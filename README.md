@@ -22,3 +22,19 @@ git status
 const greeting = (name) => `Hello, ${name}!`;
 console.log(greeting("GitHub Markdown"));
 ```
+
+## 發布前檢查清單 (Task Lists)
+
+- [x] 完成專案介紹與基礎語法排版
+- [x] 補齊指令範例與對照表格
+- [ ] 完成 Pull Request 審查與合併
+
+## 協作流程圖 (Mermaid)
+```mermaid
+flowchart LR
+    A[建立功能分支] --> B[撰寫 Markdown 並預覽]
+    B --> C[發起 Pull Request]
+    C --> D{審查通過？}
+    D -- 是 --> E[合併至 main]
+    D -- 否 --> B
+```
